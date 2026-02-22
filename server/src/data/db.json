@@ -1,0 +1,11 @@
+{
+  "users": [
+    {"id":"u1","name":"Demo User","email":"demo@local.app","password":"$2b$10$Q2b9YgG8QYYVdwM5SZMSe.PDwJZtrdrIW6DCeU44y7Nys8lm2Sle2","role":"customer"}
+  ],
+  "listings": [
+    {"id":"l1","type":"babysitting","title":"CPR Certified Sitter","price":28,"rating":4.9,"location":"San Francisco"},
+    {"id":"l2","type":"tutoring","title":"SAT Math Expert","price":45,"rating":4.8,"location":"Oakland"}
+  ],
+  "bookings": [],
+  "messages": []
+}
